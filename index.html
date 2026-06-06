@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="hero">
+        <h1>Advanced Image Gallery</h1>
+        <p>Responsive Gallery with Search, Filter, Theme Toggle & Lightbox</p>
+    </div>
+
+    <div class="top-controls">
+        <input type="text" id="search" placeholder="Search Images...">
+
+        <button class="theme-btn" id="themeBtn">
+            🌙 Theme
+        </button>
+    </div>
+
+    <div class="filters">
+
+        <button class="filter-btn active" data-filter="all">All</button>
+
+        <button class="filter-btn" data-filter="Nature">Nature</button>
+
+        <button class="filter-btn" data-filter="Travel">Travel</button>
+
+        <button class="filter-btn" data-filter="Landscape">Landscape</button>
+
+    </div>
+
+    <div class="gallery">
+
+        <div class="card" data-category="Nature">
+            <img loading="lazy"
+                src="https://picsum.photos/id/1015/600/400"
+                alt="Mountain View">
+
+            <div class="overlay">
+                <h3>Mountain View</h3>
+                <span>Nature</span>
+            </div>
+        </div>
+
+        <div class="card" data-category="Travel">
+            <img loading="lazy"
+                src="https://picsum.photos/id/1016/600/400"
+                alt="Forest Trail">
+
+            <div class="overlay">
+                <h3>Forest Trail</h3>
+                <span>Travel</span>
+            </div>
+        </div>
+
+        <div class="card" data-category="Landscape">
+            <img loading="lazy"
+                src="https://picsum.photos/id/1018/600/400"
+                alt="River Side">
+
+            <div class="overlay">
+                <h3>River Side</h3>
+                <span>Landscape</span>
+            </div>
+        </div>
+
+        <div class="card" data-category="Nature">
+            <img loading="lazy"
+                src="https://picsum.photos/id/1020/600/400"
+                alt="Open Road">
+
+            <div class="overlay">
+                <h3>Open Road</h3>
+                <span>Nature</span>
+            </div>
+        </div>
+
+        <div class="card" data-category="Travel">
+            <img loading="lazy"
+                src="https://picsum.photos/id/1024/600/400"
+                alt="Sunny Beach">
+
+            <div class="overlay">
+                <h3>Sunny Beach</h3>
+                <span>Travel</span>
+            </div>
+        </div>
+
+        <div class="card" data-category="Landscape">
+            <img loading="lazy"
+                src="https://picsum.photos/id/1035/600/400"
+                alt="Peaceful Lake">
+
+            <div class="overlay">
+                <h3>Peaceful Lake</h3>
+                <span>Landscape</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox" id="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">&#10094;</button>
+
+        <div class="lightbox-content">
+
+            <img id="lightboxImg" src="" alt="">
+
+            <h3 id="caption"></h3>
+
+            <p id="counter"></p>
+
+            <div class="actions">
+
+                <a id="downloadBtn" download>
+                    Download
+                </a>
+
+                <button id="shareBtn">
+                    Share
+                </button>
+
+            </div>
+
+        </div>
+
+        <button class="next">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
